@@ -10,6 +10,7 @@ app = FastAPI(
 
 app.include_router(health_router)
 
+print("Supply Chain Risk Intelligence Platform initialized.")
 
 @app.get("/")
 def root():
