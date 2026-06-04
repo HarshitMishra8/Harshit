@@ -37,8 +37,8 @@ class User(Base, TimestampMixin):
         default="viewer"
     )
 
-    organization_id = mapped_column(
-        ForeignKey("organizations.id")
+    organization_id: Mapped[uuid.UUID] = mapped_column(
+    ForeignKey("organizations.id")
     )
 
-    organization = relationship("Organization")
+    organization: Mapped["Organization"] = relationship()
